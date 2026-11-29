@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tumble Tower Sandbox</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="title">
+    <h1>Tumble Tower Sandbox</h1>
+    <p id="goal">Knock the tower down — 0/12 parts down</p>
+  </div>
+  <div class="score" aria-label="Score">
+    <span>Parts <strong id="stat-parts">0</strong></span>
+    <span>Collapsed <strong id="stat-collapsed">0</strong></span>
+    <span>Balls dropped <strong id="stat-balls">0</strong></span>
+  </div>
+</header>
+<nav class="toolbar" aria-label="Build toolbar">
+  <button data-tool="ball" data-index="1" class="active">1 Ball</button>
+  <button data-tool="box" data-index="2">2 Box</button>
+  <button data-tool="plank" data-index="3">3 Plank</button>
+  <button data-tool="wheel" data-index="4">4 Wheel</button>
+  <button data-tool="cart" data-index="5">5 Spawn cart</button>
+  <button data-tool="eraser" data-index="6">6 Eraser</button>
+  <span class="sep"></span>
+  <button id="wreck-btn">Drop wrecking ball</button>
+  <button id="pause-btn">Pause</button>
+  <button id="clear-btn">Clear</button>
+  <label class="gravity">Gravity
+    <input id="gravity" type="range" min="300" max="3000" step="50" value="1500">
+    <span id="gravity-value">1.0x</span>
+  </label>
+</nav>
+<p id="hint" class="hint">Click to drop a bouncy ball. Drag any part to throw it. Keys 1-6 pick tools, Space pauses, C clears.</p>
+<div class="stage">
+  <canvas id="game" width="1280" height="800" aria-label="Tumble Tower Sandbox: a physics yard with a tower, a ramp, a cart and a wrecking ball"></canvas>
+  <div id="banner" class="banner" hidden></div>
+</div>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

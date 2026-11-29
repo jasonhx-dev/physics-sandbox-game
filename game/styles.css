@@ -1,0 +1,46 @@
+/* styles.css — Tumble Tower Sandbox: warm sunset yard, chunky toolbar. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #241a33; color: #f5efe4; font-family: Verdana, Geneva, sans-serif; }
+body { min-height: 100vh; display: flex; flex-direction: column; align-items: center; }
+
+.topbar {
+  width: 1280px; max-width: 100%;
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 10px 16px 4px;
+}
+.topbar h1 { margin: 0; font-size: 28px; letter-spacing: 1px; color: #ffd66b; }
+.topbar p { margin: 2px 0 0; font-size: 15px; color: #ffb199; font-weight: bold; }
+.score { display: flex; gap: 18px; font-size: 14px; }
+.score strong { color: #ffd66b; font-size: 18px; margin-left: 4px; }
+
+.toolbar {
+  width: 1280px; max-width: 100%;
+  display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+  padding: 8px 16px;
+}
+.toolbar button {
+  background: #3a7bd5; color: #fff; border: 2px solid #2c5ea8;
+  border-radius: 8px; padding: 9px 13px; font-size: 14px; font-weight: bold;
+  cursor: pointer;
+}
+.toolbar button:hover { background: #4a8be0; }
+.toolbar button.active { background: #e67e22; border-color: #b95f0e; }
+#wreck-btn { background: #c0392b; border-color: #922b21; }
+#wreck-btn:hover { background: #d64a38; }
+#pause-btn, #clear-btn { background: #5d6d7e; border-color: #454e5a; }
+.sep { width: 2px; height: 28px; background: #5a4a6b; margin: 0 4px; }
+.gravity { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: bold; }
+.gravity input { width: 140px; accent-color: #e67e22; }
+#gravity-value { color: #ffd66b; min-width: 38px; }
+
+.hint { margin: 0 0 8px; font-size: 13px; color: #cbb8d6; width: 1280px; max-width: 100%; padding: 0 16px; }
+
+.stage { position: relative; width: 1280px; max-width: 100%; }
+.stage canvas { display: block; width: 100%; height: auto; border: 3px solid #4a3550; border-radius: 6px; touch-action: none; }
+.banner {
+  position: absolute; left: 50%; top: 34%; transform: translateX(-50%);
+  background: rgba(192, 57, 43, 0.94); color: #fff;
+  font-size: 30px; font-weight: bold; padding: 14px 26px; border-radius: 12px;
+  border: 3px solid #ffd66b; text-align: center; max-width: 90%;
+}
+#status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
